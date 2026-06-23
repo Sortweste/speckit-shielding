@@ -1,0 +1,13 @@
+# AI tool directories
+/.cursor/
+/.claude/
+/.codex/
+/.agents/
+/.github/
+/.gemini/
+/.agent/
+/.opencode/
+/.windsurf/
+
+# AMP Lockfile
+apm_modules
